@@ -226,7 +226,7 @@
     id="backToTop"
     type="button"
     onclick="window.scrollTo({ top: 0, behavior: 'smooth' })"
-    class="hidden fixed bottom-5 left-4 z-40 w-10 h-10 rounded-full bg-white border border-hairline shadow-md items-center justify-center text-ink hover:bg-linen ui-surface-btn"
+    class="hidden fixed bottom-5 right-4 z-40 w-10 h-10 rounded-full bg-white/95 backdrop-blur border border-hairline shadow-md items-center justify-center text-ink hover:bg-linen ui-surface-btn"
     aria-label="Kembali ke atas"
   >
     <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -238,7 +238,7 @@
        HEADER STICKY (Logo Opsi 3 + Teks Utuh TerasWarga)
   ========================================================== -->
   <header id="siteHeader" class="sticky top-0 z-40 bg-paper/95 backdrop-blur-md border-b border-transparent ui-header">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10">
       <div class="flex items-center justify-between h-14 sm:h-[60px] gap-3">
 
         <!-- Kiri: Logo Opsi 3 + Wordmark Utuh TerasWarga -->
@@ -264,13 +264,14 @@
 
         <!-- Kanan: Tombol Aksi & Hamburger Mobile -->
         <div class="flex items-center gap-2 shrink-0">
-          <button
-            type="button"
-            onclick="openTrialModal('RT Aktif')"
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
             class="sm:hidden inline-flex items-center justify-center px-3 py-1.5 rounded-lg bg-forest hover:bg-forest-hover text-white text-step-sm font-medium ui-surface-btn"
           >
-            Coba gratis
-          </button>
+            Isi form
+          </a>
 
           <a
             href="https://www.figma.com/proto/uyZq0z1YHxSltcwHTFTt7n/TerasWarga?page-id=9%3A80&node-id=23-790&starting-point-node-id=23%3A790&scaling=scale-down"
@@ -282,13 +283,15 @@
             <span aria-hidden="true" class="text-subtle">↗</span>
           </a>
 
-          <button
-            type="button"
-            onclick="openTrialModal('RT Aktif')"
-            class="hidden sm:inline-flex items-center justify-center px-4 py-2 rounded-lg bg-forest hover:bg-forest-hover text-white text-step-sm font-medium ui-surface-btn"
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="hidden sm:inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-forest hover:bg-forest-hover text-white text-step-sm font-medium ui-surface-btn"
           >
-            Coba gratis 30 hari
-          </button>
+            <span>Isi form peminatan</span>
+            <span aria-hidden="true">↗</span>
+          </a>
 
           <button
             id="mobileMenuBtn"
@@ -329,13 +332,16 @@
             <span>Coba prototype Figma</span>
             <span aria-hidden="true">↗</span>
           </a>
-          <button
-            type="button"
-            onclick="closeMobileMenu(); openTrialModal('RT Aktif')"
-            class="w-full py-2.5 px-4 rounded-lg bg-forest hover:bg-forest-hover text-white text-step-sm font-medium ui-surface-btn"
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+            target="_blank"
+            rel="noopener noreferrer"
+            onclick="closeMobileMenu()"
+            class="w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-lg bg-forest hover:bg-forest-hover text-white text-step-sm font-medium ui-surface-btn"
           >
-            Coba gratis 30 hari
-          </button>
+            <span>Isi form peminatan &amp; validasi</span>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </div>
     </div>
@@ -345,44 +351,49 @@
     <!-- =========================================================
          HERO SECTION (Skala Ramping, Terpusat, & Responsif Mobile)
     ========================================================== -->
-    <section class="pt-8 pb-12 sm:pt-12 sm:pb-16 bg-paper">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section class="pt-9 sm:pt-12 lg:pt-8 pb-0 bg-paper lg:min-h-[calc(100svh-60px)] lg:max-h-[860px] flex flex-col">
+      <div class="w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 flex-1 flex flex-col justify-between">
 
-        <!-- Judul Ramping + 2 Baris Ringkas + 1 Tombol Utama -->
-        <div class="max-w-3xl mx-auto text-center pb-8 sm:pb-10">
+        <!-- Judul Ramping + 2 Baris Ringkas + 2 Tombol Sejajar -->
+        <div class="max-w-4xl mx-auto text-center pb-8 sm:pb-10 lg:my-auto lg:py-10">
           <h1
-            class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.18]"
-            style="font-size: clamp(1.65rem, 3.2vw, 2.5rem);"
+            class="font-display font-semibold text-ink tracking-[-0.025em] leading-[1.16]"
+            style="font-size: clamp(1.65rem, 3.6vw, 3rem);"
           >
             Iuran tercatat rapi, kas RT terbuka, keluhan warga tidak lagi tenggelam.
           </h1>
-          <p class="mt-3.5 max-w-lg mx-auto text-step-body text-subtle">
+          <p class="mt-4 max-w-2xl mx-auto text-subtle" style="font-size: clamp(0.875rem, 1.2vw, 1rem); line-height: 1.6;">
             Portal web pendamping grup WhatsApp untuk RT dan cluster. Tanpa install aplikasi, mulai Rp29.000/bulan, gratis 30 hari.
           </p>
-          <div class="mt-5 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3 max-w-md sm:max-w-none mx-auto">
-            <button
-              type="button"
-              onclick="openTrialModal('RT Aktif')"
-              class="inline-flex items-center justify-center px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-forest hover:bg-forest-hover text-white text-step-body font-semibold ui-surface-btn shadow-sm"
-            >
-              Mulai gratis 30 hari
-            </button>
+          <div class="mt-6 flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-2.5 sm:gap-3 max-w-md sm:max-w-none mx-auto">
             <a
               href="https://www.figma.com/proto/uyZq0z1YHxSltcwHTFTt7n/TerasWarga?page-id=9%3A80&node-id=23-790&starting-point-node-id=23%3A790&scaling=scale-down"
               target="_blank"
               rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl border border-hairline bg-white hover:bg-linen text-ink text-step-body font-semibold ui-surface-btn"
+              class="inline-flex items-center justify-center gap-2 px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl bg-forest hover:bg-forest-hover text-white text-step-body font-semibold ui-surface-btn shadow-sm"
             >
-              <svg class="w-4 h-4 text-forest shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <polygon points="6 4 20 12 6 20 6 4" />
               </svg>
               <span>Coba prototype aplikasi</span>
             </a>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center gap-1.5 px-5 py-2.5 sm:px-6 sm:py-3 rounded-xl border border-hairline bg-white hover:bg-linen text-ink text-step-body font-semibold ui-surface-btn"
+            >
+              <span>Isi form peminatan &amp; validasi</span>
+              <span aria-hidden="true" class="text-subtle">↗</span>
+            </a>
           </div>
+          <p class="mt-3 text-xs text-subtle">
+            1. Coba prototype interaktif di Figma &nbsp;&middot;&nbsp; 2. Isi formulir peminatan &amp; validasi produk (&plusmn;1 menit)
+          </p>
         </div>
 
         <!-- Ilustrasi Editorial Lingkungan Komplek (Crop Terfokus di Mobile, Panorama Penuh di Desktop) -->
-        <div class="max-w-4xl mx-auto px-1 sm:px-6 -mb-[1px] relative z-10" aria-hidden="true">
+        <div class="w-full max-w-6xl mx-auto px-1 sm:px-4 -mb-[1px] relative z-10" aria-hidden="true">
           <!-- Versi Mobile Terfokus: PJU, 2 Warga, Rumah 2 Lantai, & Pos RT 04 -->
           <svg class="w-full h-auto block sm:hidden" viewBox="265 42 505 114" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M286 155V62C286 54 291 50 299 50H311" stroke="#18181B" stroke-width="1.7" stroke-linecap="round"/>
@@ -498,92 +509,6 @@
             <circle cx="934" cy="112" r="12" fill="#FAF9F7" stroke="#1B4332" stroke-width="1.5"/>
           </svg>
         </div>
-
-        <!-- Bingkai Jendela Pratinjau Portal -->
-        <div class="rounded-2xl bg-white border border-hairline shadow-[0_10px_32px_rgba(24,24,27,0.05)] overflow-hidden relative z-20">
-          <!-- Bar Atas Browser -->
-          <div class="px-4 sm:px-5 py-3 bg-paper border-b border-hairline flex flex-wrap items-center justify-between gap-2">
-            <div class="flex items-center gap-2.5">
-              <div class="flex items-center gap-1.5" aria-hidden="true">
-                <span class="w-2 h-2 rounded-full bg-hairline"></span>
-                <span class="w-2 h-2 rounded-full bg-hairline"></span>
-                <span class="w-2 h-2 rounded-full bg-hairline"></span>
-              </div>
-              <span class="text-step-sm text-subtle font-medium hidden sm:inline">portal.teraswarga.id/rt04-melati</span>
-            </div>
-            <p class="text-step-sm font-medium text-forest">
-              Laporan kas terbuka, Nov 2026
-            </p>
-          </div>
-
-          <!-- Isi Ringkas Dasbor -->
-          <div class="p-4 sm:p-6 grid grid-cols-1 lg:grid-cols-12 gap-5 sm:gap-7">
-            <!-- Metrik Utama -->
-            <div class="lg:col-span-5 flex flex-col justify-between space-y-4">
-              <div>
-                <p class="text-step-sm font-medium text-subtle">Saldo kas RT 04 / Cluster Melati</p>
-                <p
-                  id="heroSaldoKas"
-                  data-count-target="24650000"
-                  data-count-format="rupiah"
-                  class="text-step-h2 font-bold text-ink mt-1 tabular-nums"
-                >
-                  Rp24.650.000
-                </p>
-                <p class="text-step-sm text-forest font-medium mt-1 tabular-nums">+Rp9.600.000 iuran masuk bulan ini, nota terlampir</p>
-              </div>
-
-              <div class="grid grid-cols-2 gap-3">
-                <div class="p-3.5 rounded-xl bg-paper">
-                  <p class="text-step-sm text-subtle">Iuran lunas</p>
-                  <p class="text-step-body font-bold text-ink mt-0.5 tabular-nums">64 <span class="text-step-sm font-normal text-subtle">/ 72 KK</span></p>
-                  <div class="w-full h-1.5 bg-hairline rounded-full mt-2 overflow-hidden">
-                    <div class="h-full bg-forest rounded-full" style="width: 89%"></div>
-                  </div>
-                </div>
-                <div class="p-3.5 rounded-xl bg-paper">
-                  <p class="text-step-sm text-subtle">Keluhan warga</p>
-                  <p class="text-step-body font-bold text-ink mt-0.5 tabular-nums">14 <span class="text-step-sm font-normal text-subtle">selesai</span></p>
-                  <p class="text-step-sm text-terracotta font-medium mt-1.5 tabular-nums">2 diproses</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- Daftar Aktivitas Lingkungan Terbaru -->
-            <div class="lg:col-span-7 border-t lg:border-t-0 lg:border-l border-hairline pt-4 lg:pt-0 lg:pl-7">
-              <div class="flex items-center justify-between mb-3">
-                <p class="text-step-sm font-semibold text-ink">Aktivitas lingkungan terbaru</p>
-                <a href="#simulasi" class="text-step-sm font-semibold text-forest hover:underline ui-link">Buka simulasi &rarr;</a>
-              </div>
-
-              <div class="divide-y divide-hairline">
-                <div class="py-2.5 flex items-center justify-between gap-3">
-                  <div class="min-w-0">
-                    <p class="text-step-body font-medium text-ink truncate">Iuran bulanan Blok B-12 (Bpk. Hendra)</p>
-                    <p class="text-step-sm text-subtle mt-0.5 truncate">Terverifikasi QRIS, kuitansi No. 2026-114</p>
-                  </div>
-                  <span class="shrink-0 text-step-body font-semibold text-forest tabular-nums">+Rp150.000</span>
-                </div>
-
-                <div class="py-2.5 flex items-center justify-between gap-3">
-                  <div class="min-w-0">
-                    <p class="text-step-body font-medium text-ink truncate">Perbaikan lampu PJU gerbang Blok A</p>
-                    <p class="text-step-sm text-subtle mt-0.5 truncate">Tiket KL-018, foto bukti perbaikan terlampir</p>
-                  </div>
-                  <span class="shrink-0 text-step-sm font-semibold text-forest">Selesai</span>
-                </div>
-
-                <div class="py-2.5 flex items-center justify-between gap-3">
-                  <div class="min-w-0">
-                    <p class="text-step-body font-medium text-ink truncate">Pengeluaran kebersihan dan angkut sampah</p>
-                    <p class="text-step-sm text-subtle mt-0.5 truncate">Kas keluar, nota foto diunggah Bendahara</p>
-                  </div>
-                  <span class="shrink-0 text-step-body font-semibold text-terracotta tabular-nums">-Rp1.250.000</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -591,7 +516,7 @@
          ALUR KERJA & PERBANDINGAN (Visual + Tabel 4 Baris Ringkas)
     ========================================================== -->
     <section id="alur" class="py-10 sm:py-14 bg-white border-y border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-8 items-end mb-7">
           <div class="lg:col-span-7">
             <h2 class="font-display text-step-h2 font-semibold text-ink">
@@ -684,7 +609,7 @@
          UNTUK SIAPA: tiga peran pengguna (Strip Ringkas)
     ========================================================== -->
     <section id="untuk" class="py-8 sm:py-10 bg-linen/50 border-b border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-5">
           <h2 class="font-display text-step-h2 font-semibold text-ink">Satu portal untuk tiga peran.</h2>
           <p class="text-step-sm text-subtle">Dibayar dari kas RT, warga tidak ditagih terpisah.</p>
@@ -711,7 +636,7 @@
          SIMULASI INTERAKTIF (Tab Segmented di Mobile + Kartu Mutasi Mobile)
     ========================================================== -->
     <section id="simulasi" class="py-12 sm:py-16 bg-paper">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 lg:gap-8 items-end mb-7">
           <div class="lg:col-span-8">
             <h2 class="font-display text-step-h2 font-semibold text-ink">
@@ -738,8 +663,8 @@
 
         <div class="mb-4 px-4 py-3 rounded-xl bg-sage-tint/70 border border-forest/15 flex flex-col sm:flex-row sm:items-center justify-between gap-2.5">
           <p class="text-step-sm text-ink">
-            <span class="font-semibold text-forest">Ingin mencoba versi aplikasi penuh?</span>
-            Buka prototype interaktif kami langsung di Figma:
+            <span class="font-semibold text-forest">Coba versi aplikasi penuh di Figma,</span>
+            lalu bantu kami mengisi formulir validasi &amp; peminatan:
           </p>
           <div class="flex flex-wrap items-center gap-2 shrink-0">
             <a
@@ -758,6 +683,15 @@
               class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-forest/25 bg-white hover:bg-linen text-forest text-xs font-semibold ui-surface-btn"
             >
               <span>Dasbor Pengurus RT</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-terracotta/30 bg-terracotta-tint hover:bg-white text-terracotta text-xs font-semibold ui-surface-btn"
+            >
+              <span>Isi Form Validasi</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -1044,7 +978,7 @@
          FITUR LENGKAP (Bento Grid Kompak + 6 Ilustrasi Garis Kustom)
     ========================================================== -->
     <section id="fitur" class="py-12 sm:py-16 bg-white border-t border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 lg:gap-8 items-end mb-8">
           <div class="lg:col-span-7">
             <h2 class="font-display text-step-h2 font-semibold text-ink">
@@ -1191,7 +1125,7 @@
          CARA MULAI: tiga langkah ringkas
     ========================================================== -->
     <section id="mulai" class="py-10 sm:py-12 bg-paper border-t border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6">
           <h2 class="font-display text-step-h2 font-semibold text-ink">Mulai dalam tiga langkah.</h2>
           <p class="text-step-sm text-subtle">Target siap pakai kurang dari 15 menit.</p>
@@ -1227,7 +1161,7 @@
          BAND FAKTA & UNIT EKONOMI (Latar Forest + Count-Up Angka)
     ========================================================== -->
     <section class="py-10 sm:py-12 bg-forest text-white">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
           <div class="lg:col-span-4">
             <h2 class="font-display text-step-h2 font-semibold text-white">
@@ -1261,7 +1195,7 @@
          TIGA SITUASI NYATA (Ilustrasi Skenario Lapangan)
     ========================================================== -->
     <section class="py-12 sm:py-14 bg-paper border-b border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="max-w-xl mx-auto text-center mb-7">
           <h2 class="font-display text-step-h2 font-semibold text-ink">
             Tiga masalah umum yang kami selesaikan.
@@ -1355,7 +1289,7 @@
          HARGA & PAKET TRANSPARAN
     ========================================================== -->
     <section id="harga" class="py-12 sm:py-16 bg-white">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="flex flex-col md:flex-row md:items-end justify-between gap-5 mb-8">
           <div class="max-w-xl">
             <h2 class="font-display text-step-h2 font-semibold text-ink">
@@ -1418,13 +1352,15 @@
                 <li class="flex items-start gap-2"><span class="text-forest font-bold">&check;</span><span>Hingga 2 akun pengurus</span></li>
               </ul>
             </div>
-            <button
-              type="button"
-              onclick="openTrialModal('Cluster Mini')"
-              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-linen border border-hairline text-ink text-step-sm font-semibold ui-surface-btn"
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-white hover:bg-linen border border-hairline text-ink text-step-sm font-semibold ui-surface-btn"
             >
-              Coba gratis 30 hari
-            </button>
+              <span>Daftar &amp; isi form peminatan</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
 
           <!-- Paket 2: RT Aktif (Pilihan Utama Berlatar Forest) -->
@@ -1447,13 +1383,15 @@
                 <li class="flex items-start gap-2"><span class="text-white font-bold">&check;</span><span>Hingga 5 akun pengurus</span></li>
               </ul>
             </div>
-            <button
-              type="button"
-              onclick="openTrialModal('RT Aktif')"
-              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-linen text-forest text-step-sm font-semibold ui-surface-btn"
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-white hover:bg-linen text-forest text-step-sm font-semibold ui-surface-btn"
             >
-              Coba gratis 30 hari
-            </button>
+              <span>Daftar &amp; isi form peminatan</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
 
           <!-- Paket 3: RW / Estate -->
@@ -1476,13 +1414,15 @@
                 <li class="flex items-start gap-2"><span class="text-forest font-bold">&check;</span><span>Admin dan peran tanpa batas</span></li>
               </ul>
             </div>
-            <button
-              type="button"
-              onclick="openTrialModal('RW / Estate')"
-              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-white hover:bg-linen border border-hairline text-ink text-step-sm font-semibold ui-surface-btn"
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="mt-6 w-full inline-flex items-center justify-center gap-1.5 py-2.5 px-4 rounded-xl bg-white hover:bg-linen border border-hairline text-ink text-step-sm font-semibold ui-surface-btn"
             >
-              Coba gratis 30 hari
-            </button>
+              <span>Daftar &amp; isi form peminatan</span>
+              <span aria-hidden="true">↗</span>
+            </a>
           </div>
         </div>
 
@@ -1500,7 +1440,7 @@
          KEAMANAN DAN PRIVASI DATA (Ringkas 2x2)
     ========================================================== -->
     <section id="aman" class="py-10 sm:py-12 bg-linen/50 border-t border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="flex flex-col sm:flex-row sm:items-baseline justify-between gap-2 mb-6">
           <h2 class="font-display text-step-h2 font-semibold text-ink">Keamanan dan privasi data warga.</h2>
           <p class="text-step-sm text-subtle">Terbuka bagi warga terdaftar, tertutup untuk pihak luar.</p>
@@ -1531,7 +1471,7 @@
          TANYA JAWAB / FAQ (4 Pertanyaan Ringkas Tanpa Duplikasi)
     ========================================================== -->
     <section id="faq" class="py-10 sm:py-14 bg-paper border-t border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
 
           <div class="lg:col-span-4 flex flex-col justify-between">
@@ -1635,24 +1575,26 @@
          CTA PENUTUP (1 Aksi Utama)
     ========================================================== -->
     <section class="py-10 sm:py-14 bg-white border-t border-hairline">
-      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 reveal-on-scroll">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 reveal-on-scroll">
         <div class="rounded-2xl bg-forest text-white p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-5">
           <div class="max-w-xl">
             <h2 class="font-display text-step-h2 font-semibold text-white">
               Siap merapikan kas dan keluhan di lingkungan Anda?
             </h2>
             <p class="text-step-body text-white/85 mt-1.5">
-              Uji coba gratis 30 hari penuh, plus bantuan impor daftar rumah dari Excel.
+              Coba prototype aplikasi di Figma, lalu isi formulir validasi &amp; peminatan untuk mendukung peluncuran TerasWarga.
             </p>
           </div>
           <div class="shrink-0 flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
-            <button
-              type="button"
-              onclick="openTrialModal('RT Aktif')"
-              class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-white hover:bg-linen text-forest text-step-body font-semibold ui-surface-btn"
+            <a
+              href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full sm:w-auto inline-flex items-center justify-center gap-1.5 px-5 py-2.5 rounded-xl bg-white hover:bg-linen text-forest text-step-body font-semibold ui-surface-btn"
             >
-              Daftar uji coba 30 hari
-            </button>
+              <span>Isi form validasi &amp; peminatan</span>
+              <span aria-hidden="true">↗</span>
+            </a>
             <a
               href="https://www.figma.com/proto/uyZq0z1YHxSltcwHTFTt7n/TerasWarga?page-id=9%3A80&node-id=23-790&starting-point-node-id=23%3A790&scaling=scale-down"
               target="_blank"
@@ -1671,8 +1613,8 @@
   <!-- =========================================================
        FOOTER MINIMALIS (Logo Opsi 3 + Teks Utuh TerasWarga)
   ========================================================== -->
-  <footer class="bg-paper border-t border-hairline py-8">
-    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+  <footer class="bg-paper border-t border-hairline pt-8 pb-20 sm:py-8">
+    <div class="max-w-[1360px] mx-auto px-4 sm:px-6 lg:px-10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
       <div class="flex items-center gap-2.5">
         <svg class="w-7 h-7 shrink-0" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <rect x="0" y="0" width="40" height="40" rx="10" fill="#1B4332" />
@@ -1694,6 +1636,7 @@
         <a href="#harga" class="hover:text-ink ui-link">Harga</a>
         <a href="#faq" class="hover:text-ink ui-link">Tanya jawab</a>
         <a href="https://www.figma.com/proto/uyZq0z1YHxSltcwHTFTt7n/TerasWarga?page-id=9%3A80&node-id=23-790&starting-point-node-id=23%3A790&scaling=scale-down" target="_blank" rel="noopener noreferrer" class="font-medium text-forest hover:underline ui-link">Prototype Figma ↗</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSeNqhq2eXv9afZG_3u9DwXEJ3LC1BXAt3fxRs2YmK2Gk5bUSw/viewform" target="_blank" rel="noopener noreferrer" class="font-medium text-terracotta hover:underline ui-link">Form Peminatan ↗</a>
         <span>&copy; 2026 TerasWarga</span>
       </div>
     </div>
